@@ -1,0 +1,2 @@
+# Stima-delle-quotazioni-immobiliari-con-il-Machine-Learning-un-analisi-dei-dati-OMI-di-Reggio-Emilia-
+Sviluppo e confronto di quattro modelli predittivi per la stima delle quotazioni di compravendita immobiliare nella provincia di Reggio Emilia, su un dataset di 2.108 osservazioni dell’Osservatorio del Mercato Immobiliare (OMI). I modelli sono stati addestrati sui dati del secondo semestre 2024 e valutati sui dati del primo semestre 2025.
